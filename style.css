@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Raleway", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: left;
+  background: url("https://images.pexels.com/photos/132037/pexels-photo-132037.jpeg") no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(30, 0, 80, 0.35);
+  z-index: -1;
+}
+
+.wrapper {
+  width: 400px;
+  max-width: 90%;
+}
+
+.title {
+  text-align: center;
+  font-size: 38px;
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+}
+
+.tab-box {
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+  padding-bottom: 35px;
+}
+
+/* radios de tabs */
+input[type="radio"] {
+  display: none;
+}
+
+.tab-header {
+  display: flex;
+}
+
+.tab-header label {
+  flex: 1;
+  text-align: center;
+  padding: 14px 0;
+  font-weight: 500;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.25);
+  color: #555;
+  transition: all 0.3s;
+}
+
+#tab-1:checked ~ .tab-header label[for="tab-1"],
+#tab-2:checked ~ .tab-header label[for="tab-2"] {
+  background: #4b2a7b;
+  color: #fff;
+}
+
+.tab-body {
+  padding: 25px 40px 0;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 5px;
+  color: #f7f7f7;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 2px;
+  background: #fff;
+  font-size: 14px;
+  outline: none;
+}
+
+.inline-group {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  color: #eee;
+  margin-bottom: 20px;
+}
+
+.inline-group input[type="checkbox"] {
+  margin-right: 6px;
+}
+
+.btn-primary {
+  width: 100%;
+  border: none;
+  padding: 11px 0;
+  margin-bottom: 15px;
+  background: #4b2a7b;
+  color: #fff;
+  text-transform: uppercase;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.forgot {
+  text-align: center;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.social-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.social-buttons button {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  font-size: 13px;
+  cursor: pointer;
+  color: #fff;
+}
+
+.social-twitter {
+  background: #1da1f2;
+}
+
+.social-facebook {
+  background: #3b5998;
+}
+
+/* contenido de los tabs */
+.tab-content {
+  display: none;
+}
+
+#tab-1:checked ~ .tab-body .signin-content {
+  display: block;
+}
+
+#tab-2:checked ~ .tab-body .signup-content {
+  display: block;
+}
+
+.footer {
+  text-align: center;
+  font-size: 11px;
+  margin-top: 25px;
+  opacity: 0.75;
+}
+
+@media (max-width: 480px) {
+  .tab-body {
+    padding: 20px;
+  }
+}
